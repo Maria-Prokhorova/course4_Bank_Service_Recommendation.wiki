@@ -1,1 +1,1 @@
-документ в формате Swagger.
+Документация REST API приложения в формате OpenAPI (Swagger).
